@@ -1,0 +1,63 @@
+/* NAVBAR GENERAL */
+.navbar-custom {
+  background: linear-gradient(90deg, #007bff, #00bfa6);
+  padding: 0.75rem 1.5rem;
+  border-bottom: 3px solid #e0f2f1;
+}
+
+/* LOGO / NOMBRE */
+.navbar-brand {
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+/* ENLACES */
+.navbar-nav .nav-link {
+  color: #f0f0f0 !important;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin-right: 10px;
+  border-radius: 8px;
+  padding: 8px 15px;
+}
+
+/* EFECTO HOVER */
+.navbar-nav .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #ffffff !important;
+}
+
+/* ENLACE ACTIVO */
+.navbar-nav .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.35);
+  color: #fff !important;
+  font-weight: bold;
+}
+
+/* BOTÓN DE CERRAR SESIÓN */
+.btn-outline-light {
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.btn-outline-light:hover {
+  background-color: #ffffff;
+  color: #007bff;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  .navbar-nav .nav-link {
+    margin-right: 0;
+    margin-bottom: 5px;
+  }
+
+  .d-flex.align-items-center {
+    margin-top: 10px;
+  }
+}

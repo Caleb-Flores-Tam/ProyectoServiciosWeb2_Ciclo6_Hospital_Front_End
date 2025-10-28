@@ -1,0 +1,43 @@
+<div class="container mt-3">
+  <h2>Registrar Medico</h2>
+  <form [formGroup]="medicoForm" (ngSubmit)="onSubmit()">
+
+    <div class="form-floating mb-3 mt-3">
+      <input type="text" formControlName="nomDoctor" class="form-control" id="nomDoctor" placeholder="Enter nombre doctor" name="nomDoctor">
+      <label for="nomDoctor">Nombre Doctor</label>
+    </div>
+
+    <div class="col-md-4">
+      <label for="inputState" class="form-label">Especialidad</label>
+      <select id="inputState" formControlName="idEspecialidad" class="form-select">
+        <option value="">Seleccione una especialidad</option>
+        @for (item of listEspecialidades; track $index) {
+          <option [value]="item.idEspecialidad">{{ item.especialidad }}</option>
+        }
+      </select>
+    </div>
+
+    <div class="form-floating mt-3 mb-3">
+      <input type="text" formControlName="nacionalidad" class="form-control" id="nacionalidad" placeholder="Enter nacionalidad" name="nacionalidad">
+      <label for="nacionalidad">Nacionalidad</label>
+    </div>
+
+    <div class="form-floating mt-3 mb-3">
+      <input type="text" formControlName="dni" class="form-control" id="dni" placeholder="Enter DNI" name="dni">
+      <label for="dni">DNI</label>
+    </div>
+
+    <div class="form-floating mt-3 mb-3">
+      <input type="date" formControlName="fecha" class="form-control" id="fecha" placeholder="Enter fecha" name="fecha">
+      <label for="fecha">Fecha</label>
+    </div>
+
+    <div class="form-floating mt-3 mb-3">
+      <input type="email" formControlName="correo" class="form-control" id="correo" placeholder="Enter correo" name="correo">
+      <label for="correo">Correo</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Registrar</button>
+  </form>
+</div>
+

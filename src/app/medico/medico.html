@@ -1,0 +1,85 @@
+<div class="container mt-3">
+  <h2>Listado de Médicos</h2>
+  <p>Información de los médicos registrados en el sistema.</p>
+  <button class="btn btn-primary mb-3" routerLink="register">Registrar Médico</button>
+
+  <table class="table table-custom">
+    <thead class="table-success">
+      <tr>
+        <th class="text-center">Código Doctor</th>
+        <th class="text-center">Nombre Doctor</th>
+        <th class="text-center">Especialidad</th>
+        <th class="text-center">Nacionalidad</th>
+        <th class="text-center">DNI</th>
+        <th class="text-center">Fecha Registro Doctor</th>
+        <th class="text-center">Correo</th>
+        <th>Opciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (item of userList; track $index) {
+        <tr>
+          <td class="text-center">{{ item.cod_doc }}</td>
+          <td class="text-center">{{ item.nomDoctor }}</td>
+          <td class="text-center">{{ item.especialidadNombre }}</td>
+          <td class="text-center">{{ item.nacionalidad }}</td>
+          <td class="text-center">{{ item.dni }}</td>
+          <td class="text-center">{{ item.fecha }}</td>
+          <td class="text-center">{{ item.correo }}</td>
+          <td>
+            <button
+              class="btn btn-warning btn-sm"
+              [routerLink]="['/medico/actualizar', item.cod_doc]"
+            >
+              Editar
+            </button>
+            |
+            <button
+              class="btn btn-danger btn-sm"
+              data-bs-toggle="modal"
+              data-bs-target="#modalEliminar"
+              (click)="abrirModal(item)"
+            >
+              Eliminar
+            </button>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
+
+<!-- Modal Eliminar Médico -->
+<div class="modal fade" id="modalEliminar" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h4 class="modal-title">Confirmar eliminación</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <p>
+          ¿Seguro que deseas eliminar al médico
+          <b>{{ medicoSeleccionado?.nomDoctor }}</b>?
+        </p>
+      </div>
+
+      <div class="modal-footer">
+        <button
+          type="button"
+          class="btn btn-danger"
+          (click)="eliminarSeleccionado()"
+          data-bs-dismiss="modal"
+        >
+          Sí, eliminar
+        </button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+          Cancelar
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>

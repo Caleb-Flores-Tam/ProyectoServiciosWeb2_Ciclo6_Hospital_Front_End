@@ -1,0 +1,72 @@
+<div class="container mt-3">
+  <h2>Listado de Especialidades</h2>
+  <p>Informacion de las especialidades registradas en el sistema.</p>
+  <button class="btn btn-primary mb-3" routerLink="registerEspe">Registrar Especialidad</button>
+  <table class="table">
+    <thead class="table-success">
+      <tr>
+        <th class="text-center">Codigo Especialidad</th>
+        <th class="text-center">Nombre Especialidad</th>
+        <th class="text-center">Descripcion</th>
+        <th>Opciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (item of espeList; track $index) {
+        <tr>
+          <td class="text-center">{{ item.idEspecialidad }}</td>
+          <td class="text-center">{{ item.especialidad }}</td>
+          <td class="text-center">{{ item.descEspecialidad }}</td>
+
+          <td>
+            <button class="btn btn-warning btn-sm" [routerLink]="['/especialidades/actualizarEspe', item.idEspecialidad]">Editar</button>
+            |
+            <button
+              class="btn btn-danger btn-sm"
+              data-bs-toggle="modal"
+              data-bs-target="#myModal"
+              (click)="abrirModal(item)"
+            >
+              Eliminar
+            </button>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="myModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h4 class="modal-title">Confirmar eliminación</h4>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <p>
+          ¿Seguro que deseas eliminar la especialidad
+          <b>{{ especialidadSeleccionada?.especialidad }}</b>?
+        </p>
+      </div>
+
+      <div class="modal-footer">
+        <button
+          type="button"
+          class="btn btn-danger"
+          (click)="eliminarSeleccionada()"
+          data-bs-dismiss="modal"
+        >
+          Sí, eliminar
+        </button>
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+          Cancelar
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>

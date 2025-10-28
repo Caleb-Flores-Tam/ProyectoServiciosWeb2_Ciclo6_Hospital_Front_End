@@ -1,0 +1,19 @@
+<div class="container mt-3">
+  <h2>Registrar Especialidad</h2>
+  <form [formGroup]="espeForm" (ngSubmit)="onSubmit()">
+
+    <div class="form-floating mb-3 mt-3">
+  <input type="text" formControlName="especialidad" class="form-control" id="especialidad" placeholder="Nombre Especialidad">
+  <label for="especialidad">Nombre Especialidad</label>
+</div>
+
+<div class="form-floating mb-3 mt-3">
+  <input type="text" formControlName="descEspecialidad" class="form-control" id="descEspecialidad" placeholder="Descripción Especialidad">
+  <label for="descEspecialidad">Descripción Especialidad</label>
+</div>
+
+    <button type="submit" class="btn btn-primary">Registrar</button>
+
+  </form>
+</div>
+

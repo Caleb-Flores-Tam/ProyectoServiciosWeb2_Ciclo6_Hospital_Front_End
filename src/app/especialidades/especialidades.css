@@ -1,0 +1,316 @@
+/* CONTENEDOR GENERAL */
+.container {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 20px 25px;
+  box-shadow: 0px 4px 10px rgba(0, 123, 255, 0.1);
+  animation: fadeIn 0.5s ease;
+}
+
+/* TÍTULO PRINCIPAL */
+h2 {
+  color: #007bff;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* SUBTÍTULO */
+p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+/* BOTÓN REGISTRAR */
+.btn-primary {
+  background: linear-gradient(90deg, #007bff, #00bfa6);
+  border: none;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #00bfa6, #007bff);
+  transform: scale(1.03);
+}
+
+/* TABLA GENERAL */
+.table {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* CABECERA */
+.table thead {
+  background: linear-gradient(90deg, #00bfa6, #007bff);
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* CELDAS */
+.table th,
+.table td {
+  vertical-align: middle;
+  font-size: 0.9rem;
+  padding: 12px;
+}
+
+/* FILAS */
+.table tbody tr {
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: #e8f5fe;
+  transform: scale(1.01);
+}
+
+/* BOTONES EDITAR Y ELIMINAR */
+.btn-warning {
+  background-color: #ffc107;
+  color: #212529;
+  border: none;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-warning:hover {
+  background-color: #ffca2c;
+  transform: scale(1.05);
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-danger:hover {
+  background-color: #bb2d3b;
+  transform: scale(1.05);
+}
+
+/* MODAL */
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  border-top: 4px solid #00bfa6;
+}
+
+.modal-header {
+  background: linear-gradient(red, darkred);
+  color: white;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.modal-footer .btn-danger {
+  background: linear-gradient(90deg, #dc3545, #ff4d4d);
+  border: none;
+}
+
+.modal-footer .btn-secondary {
+  background-color: #6c757d;
+  border: none;
+}
+
+.modal-footer .btn:hover {
+  transform: scale(1.03);
+}
+
+/* ANIMACIÓN DE APARICIÓN */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* TABLA GENERAL */
+.table {
+  background-color: #f8f9fa; /* Fondo más claro */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* CABECERA */
+.table thead {
+  background: linear-gradient(90deg, #00bfa6, #007bff); /* Gradiente verde-azul */
+  color: #ffffff;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* FILAS ALTERNADAS */
+.table tbody tr:nth-child(even) {
+  background-color: #e0f7fa; /* celeste muy claro */
+}
+
+.table tbody tr:nth-child(odd) {
+  background-color: #f1f8ff; /* azul muy pálido */
+}
+
+/* CELDAS */
+.table th,
+.table td {
+  vertical-align: middle;
+  font-size: 0.9rem;
+  padding: 12px 15px;
+  text-align: center;
+}
+
+/* EFECTO HOVER */
+.table tbody tr:hover {
+  background-color: #b2ebf2;
+  transform: scale(1.01);
+  transition: all 0.2s ease;
+}
+
+/* BOTONES EDITAR Y ELIMINAR */
+.btn-warning {
+  background-color: #ffc107;
+  color: #212529;
+  border-radius: 6px;
+  transition: transform 0.2s;
+}
+
+.btn-warning:hover {
+  transform: scale(1.05);
+  background-color: #ffca2c;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: #fff;
+  border-radius: 6px;
+  transition: transform 0.2s;
+}
+
+.btn-danger:hover {
+  transform: scale(1.05);
+  background-color: #bb2d3b;
+}
+.table {
+  background-color: #f8f9fa !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+  box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+.table thead {
+  background: linear-gradient(90deg, #00bfa6, #007bff) !important;
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #e0f7fa !important;
+}
+
+.table tbody tr:nth-child(odd) {
+  background-color: #f1f8ff !important;
+}
+.table-custom {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 2px 12px rgba(0,0,0,0.08);
+}
+
+.table-custom thead {
+  background: linear-gradient(90deg, #00bfa6, #007bff);
+  color: #fff;
+}
+
+.table-custom tbody tr:nth-child(even) {
+  background-color: #e0f7fa;
+}
+
+.table-custom tbody tr:nth-child(odd) {
+  background-color: #f1f8ff;
+}
+/* Modal personalizado */
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  border: none;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header del modal */
+.modal-header {
+  background-color: #dc3545; /* rojo para alertar eliminación */
+  color: white;
+  border-bottom: none;
+  padding: 1rem 1.5rem;
+}
+
+.modal-header .btn-close {
+  filter: invert(1);
+}
+
+/* Título */
+.modal-title {
+  font-weight: 600;
+}
+
+/* Body del modal */
+.modal-body {
+  padding: 1.5rem;
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Texto en negrita del nombre del médico */
+.modal-body b {
+  color: #dc3545;
+}
+
+/* Footer del modal */
+.modal-footer {
+  border-top: none;
+  padding: 1rem 1.5rem;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+/* Botón eliminar */
+.modal-footer .btn-danger {
+  background-color: #dc3545;
+  border: none;
+  transition: 0.3s;
+}
+
+.modal-footer .btn-danger:hover {
+  background-color: #c82333;
+}
+
+/* Botón cancelar */
+.modal-footer .btn-secondary {
+  background-color: #6c757d;
+  border: none;
+  transition: 0.3s;
+}
+
+.modal-footer .btn-secondary:hover {
+  background-color: #5c636a;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .modal-dialog {
+    max-width: 95%;
+    margin: 1.5rem auto;
+  }
+}

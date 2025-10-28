@@ -1,0 +1,100 @@
+
+/* Contenedor general */
+.container {
+  max-width: 700px;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+  margin-top: 50px;
+}
+
+/* Título */
+h2 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* Inputs y selects flotantes */
+.form-floating .form-control,
+.form-select {
+  border-radius: 8px;
+  padding: 12px 15px;
+  border: 1px solid #ced4da;
+  transition: all 0.3s ease;
+}
+
+.form-floating .form-control:focus,
+.form-select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.4);
+}
+
+/* Labels flotantes */
+.form-floating > label {
+  color: #6c757d;
+  font-weight: 500;
+}
+
+/* Botón */
+button.btn-primary {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+button.btn-primary:hover {
+  background-color: #0056b3;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+  transform: translateY(-2px);
+}
+
+/* Margen entre los campos del formulario */
+.form-floating,
+.col-md-4 {
+  margin-bottom: 20px;
+}
+
+/* Select personalizado */
+select.form-select {
+  background-color: #f8f9fa;
+}
+
+select.form-select:focus {
+  background-color: #fff;
+}
+/* Inputs y selects flotantes */
+.form-floating .form-control,
+.form-floating .form-select {
+  border-radius: 8px;
+  padding: 1.6rem 0.75rem 0.5rem 0.75rem; /* suficiente espacio para el label flotante */
+  border: 1px solid #ced4da;
+  height: 60px; /* ajusta si el input es muy alto o bajo */
+  transition: all 0.3s ease;
+  background-color: #fff;
+}
+
+/* Cuando el input tiene focus */
+.form-floating .form-control:focus,
+.form-floating .form-select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.4);
+}
+
+/* Labels flotantes */
+.form-floating > label {
+  padding-left: 0.75rem;
+  color: #6c757d;
+  font-weight: 500;
+  pointer-events: none;
+}
+
+/* Placeholder obligatorio para form-floating */
+.form-floating .form-control::placeholder {
+  color: transparent; /* no se ve pero es necesario */
+}
